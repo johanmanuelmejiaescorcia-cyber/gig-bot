@@ -1,0 +1,15 @@
+{
+  "name": "gig-essentials-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "GIG ESSENTIALS Creative Director — WhatsApp Bot con Groq (gratis)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
